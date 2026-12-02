@@ -62,7 +62,7 @@ func DayActionInfo(data string, weight, height float64) string {
 		log.Println("продолжительность должна быть больше нуля")
 		return ""
 	}
-	distance := float64(step) * stepLength * float64(mInKm)
+	distance := float64(step) * stepLength
 	distancekm := distance / mInKm
 	ccal, err := spentcalories.WalkingSpentCalories(step, weight, height, duration)
 	if err != nil {
